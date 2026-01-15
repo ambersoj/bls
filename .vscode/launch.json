@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug bls",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/usr/local/mppxfr/bls/bls",
+            "args": [4000],
+            "stopAtEntry": false,
+            "cwd": "/usr/local/mppxfr/bls",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "preLaunchTask": "Build bls",
+            "setupCommands": [
+                {
+                    "description": "Enable pretty-printing for gdb",
+                    "text": "-enable-pretty-printing",
+                    "ignoreFailures": true
+                }
+            ]
+        }
+    ]
+}
